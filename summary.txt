@@ -1,0 +1,25 @@
+Price Comparison Tool - Summary
+
+This project uses Python with BeautifulSoup to scrape laptop product data 
+(name, price, rating) from e-commerce sites (Amazon & Flipkart).
+
+Scraping Logic -
+The script uses BeautifulSoup to fetch laptop data (name, price, rating) from Amazon and Flipkart.
+It parses HTML elements, cleans and standardizes the extracted data, and stores it in a Pandas DataFrame.
+The data is then exported as a CSV and visualized using a bar chart for price comparison.
+Error handling ensures smooth execution even if some fields are missing.
+
+Steps:
+1. Scrape top 10 results per site, extracting product name, price, and rating.
+2. Handle missing fields gracefully.
+3. Define search query (e.g., 'Apple Macbook Air M4').
+4. Combine results into a CSV file.
+5. Generate a bar chart comparing prices across sites.
+
+Deliverables:
+- Price_comparison_Tool.csv (scraped data)
+- Price_Comparison_Bar_Chart.png (visual comparison)
+- Script (Price_Comparison_Tool.ipynb)
+- Summary document
+
+Note: HTML structure of websites may change, requiring selector updates.
